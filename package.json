@@ -1,0 +1,14 @@
+{
+  "name": "slidev-latex-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.2.1",
+    "@slidev/theme-default": "latest",
+    "vue": "^3.5.0"
+  }
+}
